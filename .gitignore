@@ -1,7 +1,6 @@
 # Data & checkpoints
 data/
 checkpoints/
-figures/
 
 # Python
 __pycache__/

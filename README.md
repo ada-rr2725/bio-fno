@@ -126,17 +126,21 @@ python evaluate.py
 
 Produces two figures in `figures/`:
 
-- **subsonic_comparison.png** : a smooth, low gradient test case
-- **supersonic_comparison.png** : a sharp shock where Gibbs ringing is most
-  visible and the TV penalty helps the most
-
 Each figure has the full domain on the left and a zoomed view of the shock
 on the right.  The green shaded area shows where Bio FNO improves over the
 baseline.
 
 ---
 
-## Expected results
+## Results
+
+**Subsonic (smooth)** — low gradient test case:
+
+![Subsonic comparison](figures/subsonic_comparison.png)
+
+**Supersonic (shock)** — sharp shock where Gibbs ringing is most visible:
+
+![Supersonic comparison](figures/supersonic_comparison.png)
 
 | Metric | Standard FNO | Bio FNO |
 |---|---|---|
