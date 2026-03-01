@@ -1,0 +1,15 @@
+# Data & checkpoints
+data/
+checkpoints/
+figures/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Env
+.venv/
+*.env
